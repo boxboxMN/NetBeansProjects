@@ -4,10 +4,15 @@ A simple desktop-based Chat Application developed using Java and Java Swing in A
 
 📌 Project Overview
 Chat App is a Java desktop application designed to provide a basic chat interface where users can compose and send messages through a graphical user interface.
+
 This project was developed using the NetBeans GUI Builder to design and organize the application's components.
 
 🛠️ Technologies Used
+
 Programming Language: Java
+
 IDE: Apache NetBeans
+
 GUI Framework: Java Swing
+
 Project Type: Java SE Application
